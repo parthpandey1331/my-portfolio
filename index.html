@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="home-section">
+        <div class="container">
+           <h1>Hi, I'm Parth Pandey</h1>
+            <p>Frontend Developer building real-time and interactive web applications</p>
+            <div class="myimg">
+                <img src="https://tse1.mm.bing.net/th?id=OIP.54x6qpAdxvhydgGnrBMZ3wHaHX&pid=Api&P=0&h=180" alt="image" style="border-radius: 50%;">
+            </div>
+                 I'm a passionate <span class="role"></span> <br>
+                 <a href="your-resume.pdf" class="btn" target="_blank">Resume</a>
+                 <a href="https://github.com/parthpandey1331" class="btn" target="_blank">GitHub</a>
+                 <a href="https://www.linkedin.com/in/parth-pandey-b56745359/" class="btn" target="_blank">LinkedIn</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Me</h2>
+           <p>
+            Hi! I'm <strong> Parth Pandey </strong>, a passionate and dedicated 
+            <strong>Web Developer</strong> who loves building modern, responsive, 
+            and user-friendly websites.
+        </p>
+            <p>
+            I enjoy turning ideas into reality using clean and efficient code. 
+            My main focus is on creating seamless user experiences while maintaining 
+            visually appealing designs.
+        </p>
+            <p>I have hands-on experience with technologies like 
+            <strong>HTML, CSS, JavaScript, React</strong>, and basic backend tools. 
+            I'm constantly learning and improving my skills to stay updated with 
+            the latest trends in web development.</p>
+
+            <p>
+            Apart from coding, I enjoy problem-solving, exploring new technologies, 
+            and working on creative projects that challenge me to grow.
+        </p>
+
+        <p>
+            🚀 <strong>Goal:</strong> To become a skilled full-stack developer and 
+            build impactful digital solutions.
+        </p>
+        </div>
+    </section>
+
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2>Skills</h2>
+                <div class="skills-list">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>Git</span>
+                    <span>Firebase</span>
+                </div>
+            </div>
+        </section>
+
+    <section id="projects" class="projects-section">
+    <div class="container">
+        <h2>My Projects</h2>
+
+        <p style="text-align:center; color:gray; margin-bottom:20px;">
+            Real projects. Clean code. Deployed & tested.
+        </p>
+
+        <div class="projects">
+
+            <!-- SKYCAST -->
+            <div class="project-card">
+
+                <div class="project-img">
+                    <img src="image.png" alt="Skycast Nexus">
+                </div>
+
+                <h3>Skycast Nexus -- Real-Time Weather App</h3>
+
+                <div class="tech-stack">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>API</span>
+                </div>
+
+                <ul>
+                    <li>Real-time weather API</li>
+                    <li>Temperature & humidity data</li>
+                    <li>Responsive UI</li>
+                </ul>
+
+                <div class="project-buttons">
+                    <a href="https://skycast-nexus13301.netlify.app/" target="_blank">
+                        <i class="fa-solid fa-rocket"></i> Live
+                    </a>
+
+                    <a href="https://github.com/parthpandey1331/skycast-nexus" target="_blank">
+                        <i class="fa-brands fa-github"></i> Code
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- CALCIFY -->
+            <div class="project-card">
+
+                <div class="project-img">
+                    <img src="Screenshot 2026-04-11 201939.png" alt="Calcify">
+                </div>
+
+                <h3>Calcify – Interactive Calculator</h3>
+
+                <div class="tech-stack">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <ul>
+                    <li>Real-time calculations</li>
+                    <li>Error handling</li>
+                    <li>Smooth & responsive UI</li>
+                </ul>
+
+                <div class="project-buttons">
+                    <a href="https://calcify-210.netlify.app/" target="_blank">
+                        <i class="fa-solid fa-rocket"></i> Live
+                    </a>
+
+                    <a href="https://github.com/parthpandey1331/Calcify" target="_blank">
+                        <i class="fa-brands fa-github"></i> Code
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form action="https://formspree.io/f/mnjlvrje" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+               
+                <button type="submit" class="btn">
+                    <i class="fa-solid fa-paper-plane"></i> Send Message
+               </button>
+               <input type="hidden" name="_redirect" value="https://yourwebsite.com/thankyou.html">
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Parth Pandey. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://kit.fontawesome.com/58a810656e.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
